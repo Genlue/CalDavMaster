@@ -1,0 +1,8 @@
+target/
+dist/
+*.db
+*.db-shm
+*.db-wal
+*.log
+.DS_Store
+Thumbs.db
